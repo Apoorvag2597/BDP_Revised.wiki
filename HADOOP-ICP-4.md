@@ -1,11 +1,13 @@
-Name - Apoorva Geetanjali Avadhanula
-Class ID - 34
+### Name - Apoorva Geetanjali Avadhanula
+### Class ID - 34
+
 Objective -
 Create Hive Tables and Perform Queries on Petrol Data
 
 Create Hive Tables and Perform Queries on Olympics Data
 
 Features -
+
 We first create a table using hive tables, and then perform different operations on that.
 
 i. Petrol Data
