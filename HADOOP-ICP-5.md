@@ -19,69 +19,58 @@ Output of the table
 
 Importing table into HDFS
 
+Listing the files on Hadoop System 
+
+Importing into target directory 
 
 ![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/3.JPG)
 
 ![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/4.JPG)
 
 
-Listing the files on Hadoop System 
-
-Importing into target directory 
 
 
 
-Creating a table employee 
+
+
+Creating a table icp
 
 Exporting the table employee from Hadoop file system to mySQL. 
 
 Result 
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/5.JPG)
 
-Display the employee table 
+Display the table in hue
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/6.JPG) 
 
 Part 2
-Open Hive Create table part 2 in mySQL.
+Open Hive Create table icps in mySQL.
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/7.JPG)
 
-Import the part2 table from mySQL to hive. 
+Import the icps table from mySQL to hive. 
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/8.JPG)
 
 
 
 Show and describe tables 
 
-Display the table part2. 
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/9.JPG)
 
-Create a table 'emp' in hive, and load the data from acad table. 
+Display the table icps. 
+
+
+Create a table 'new' in hive, and load the data from bdp table. 
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/11.JPG)
 
 Use the hadoop ls command to find the location of the emp table. 
 
-Export the table from hive to mySQL using sqoop to empNew. 
+Export the table from hive to mySQL using sqoop to New. 
+
+I have performed two queries:
+
+1.![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/12.JPG)
+
+2.![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/HADOOP/icp5/13.JPG)
 
 
-
-Display the exported table empNew. 
-
-Part 3
-Create a SQL table part3, and loading the shakespeare.txt data into the table. 
-
-Import the part3 table into the hive. 
-
-
-
-Show tables command results shows that the part3 is imported successfully into hive.
-
-
-
-To perform statistics, wordcount and to identify patterns, first we need to create a table wordcount from shakespeare.txt file.
-
-
-
-
-
-
-
-
-
-Command and its result to perform statistics on the data. 
-
-Command and the output to perform wordcount on the data.    
 
