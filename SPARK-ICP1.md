@@ -42,7 +42,7 @@ Secondary sorting is used to sort the values in the reducer phase.
  
 
 Output- 
-![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/SPARK/ICP1/Documentation/2out.JPG)
+![](https://github.com/Apoorvag2597/BDP_Revised/blob/master/SPARK/ICP1/Documentation/2 out.JPG)
 
 
 
